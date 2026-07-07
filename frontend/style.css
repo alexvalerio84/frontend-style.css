@@ -1,0 +1,46 @@
+body{
+    margin:0;
+    background:#111827;
+    color:white;
+    font-family:Arial;
+}
+
+.container{
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+}
+
+.status{
+    background:#22c55e;
+    padding:10px;
+    border-radius:10px;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.card{
+    background:#1f2937;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+}
+
+#signal{
+    font-size:40px;
+    font-weight:bold;
+    margin:20px;
+}
+
+.history{
+    margin-top:30px;
+    background:#1f2937;
+    padding:20px;
+    border-radius:12px;
+}
+
+li{
+    margin:10px 0;
+}
